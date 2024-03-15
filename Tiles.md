@@ -1,3 +1,4 @@
+```
 Base:
 		Soil - 2 Prod
 		Sand - 1 prod
@@ -17,3 +18,4 @@ Resources:
 Improvements:
 	Unkown object - replaces ancient ruins +food, +gold, +prod, uus
 	Work site - universal improvement
+```
